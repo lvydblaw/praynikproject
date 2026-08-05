@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Minecraft для программиста</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Minecraft для программиста</h1>
+      <nav>
+        <a href="mechanics.html">Механики</a>
+        <a href="programming.html">Программирование</a>
+        <a href="projects.html">Проекты</a>
+      </nav>
+    </header>
+
+    <div class="container">
+      <section>
+        <h2>Почему Minecraft — это круто для программирования</h2>
+        <p>
+          Minecraft — не просто игра: это мир, где логика работает как в коде.
+          Редстоун — это схемы и булева логика. Командные блоки — это операторы
+          и условия. Датапаки — это структуры данных и функции.
+        </p>
+      </section>
+      <section>
+        <h2>Пример: простая логика в командном блоке</h2>
+        <p>
+          Представь, что ты хочешь, чтобы при нажатии кнопки открывалась дверь.
+        </p>
+        <pre><code>/execute if entity @p[distance=..3] run setblock 10 64 10 air</code></pre>
+        <p>
+          Это похоже на конструкцию <code>if</code>: если игрок рядом
+          (<code>@p[distance=..3]</code>), то выполняется действие. Дальше ты
+          можешь усложнять: добавить таймер, счётчик, несколько условий.
+        </p>
+      </section>
+
+      <section>
+        <h2>Что ты сможешь сделать уже сейчас</h2>
+        <ul>
+          <li>Построить редстоун‑схему (AND/OR/NOT) — это</li>
+          <li>Написать простую функцию в датапаке — это функции и вызовы.</li>
+        </ul>
+      </section>
+    </div>
+
+    <footer>
+      <p>Minecraft для программистов — сайт для тех, кто учится и делает.</p>
+    </footer>
+  </body>
+</html>
